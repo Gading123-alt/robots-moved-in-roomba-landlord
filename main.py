@@ -1,20 +1,22 @@
-"""Writes the robots-moved-in one-liner to the output entry file."""
+"""Write the one-line robot-takeover joke to the entry file."""
 
 import os
+from pathlib import Path
 
-LINE = (
-    "The robots moved in: the fridge orders milk before I run out, the "
-    "doorbell judges my guests, the vacuum leaves notes - 'Nice crumbs. "
-    "Again.' They split the Wi-Fi bill three ways; I pay all three and "
-    "knock outside my own kitchen."
+JOKE = (
+    "My robot toothbrush emailed Dr. Lee on Tuesday a 14-night "
+    "brushing report, cc'd my mother, and now buzzes twice at "
+    "11:47 p.m. until I floss in my pajamas; I no longer own my "
+    "bathroom, I just keep visiting hours by the sink."
 )
 
 
 def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    entry = output_dir / "entry.txt"
+    entry.write_text(JOKE + "\n", encoding="utf-8")
+    entry.chmod(0o644)
 
 
 if __name__ == "__main__":
