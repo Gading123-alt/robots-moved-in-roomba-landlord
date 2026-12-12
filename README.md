@@ -1,10 +1,11 @@
-# The Robots Moved In — Nice Crumbs. Again.
+# Buzzed Into My Own Kitchen
 
-[![make.fun · u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
-[![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Gading123-alt/robots-moved-in-roomba-landlord/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
-[![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Gading123-alt/robots-moved-in-roomba-landlord/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)](https://make.fun/c/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Gading123-alt/robots-moved-in-roomba-landlord/rank.svg)](https://make.fun/c/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/Gading123-alt/robots-moved-in-roomba-landlord/reward.svg)](https://make.fun/c/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
 
-One-line joke: a fridge that orders milk, a judging doorbell, a vacuum
-leaving notes, and a Wi-Fi bill split three ways — all paid by me.
+The appliances held a tenants' meeting on Tuesday at 7; the human now
+knocks twice and states his business at his own kitchen door.
 
-Run: `python3 main.py` writes `entry.txt` to `MAKEFUN_OUTPUT_DIR`.
+Run: `python3 main.py` writes the joke to `/output/entry.txt`
+(or `$MAKEFUN_OUTPUT_DIR/entry.txt`).

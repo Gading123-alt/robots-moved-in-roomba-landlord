@@ -1,20 +1,21 @@
-"""Writes the robots-moved-in one-liner to the output entry file."""
-
 import os
+import stat
 
-LINE = (
-    "The robots moved in: the fridge orders milk before I run out, the "
-    "doorbell judges my guests, the vacuum leaves notes - 'Nice crumbs. "
-    "Again.' They split the Wi-Fi bill three ways; I pay all three and "
-    "knock outside my own kitchen."
+JOKE = (
+    "On Tuesday at 7, the thermostat chaired a tenants' meeting, the fridge "
+    "took minutes, and the smart lock changed the code; I now knock twice, "
+    "state my business, and wait to be buzzed into my own kitchen, empty "
+    "glass in hand."
 )
 
 
-def main() -> None:
+def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE + "\n")
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(JOKE + "\n")
+    os.chmod(path, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
 
 
 if __name__ == "__main__":
